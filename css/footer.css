@@ -1,0 +1,332 @@
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+  position:relative;
+
+  width:calc(100vw + 80px);
+
+  margin-left:-40px;
+
+  overflow:hidden;
+
+  min-height:360px;
+
+  padding:0px 80px 0px;
+
+  margin-top:0;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.footer-bg{
+  position:absolute;
+
+  inset:0;
+
+  background-image:url('../img/footer-bg.png');
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  z-index:1;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.footer-container{
+  position:relative;
+
+  z-index:5;
+
+  width:100%;
+  max-width:1400px;
+
+  margin:0 auto;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+
+  padding:70px 0 40px;
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.footer-left{
+  max-width:550px;
+
+  display:flex;
+  flex-direction:column;
+}
+
+.footer-left h2{
+  font-family:'Outfit', sans-serif;
+
+  font-size:2.5rem;
+  font-weight:900;
+
+  color:#000;
+
+  margin-bottom:10px;
+}
+
+.footer-left p{
+  font-family:'Outfit', sans-serif;
+
+  font-size:1rem;
+  font-weight:700;
+
+  line-height:1.1;
+
+  color:#000;
+
+  margin-bottom:5px;
+
+  max-width:520px;
+}
+
+.footer-left span{
+  font-family:'Outfit', sans-serif;
+
+  font-size:1rem;
+  font-weight:500;
+
+  color:#000;
+
+  margin-bottom:60px;
+}
+
+.footer-left h3{
+  font-family:'Pixelify Sans', sans-serif;
+
+  font-size:1.5rem;
+  font-weight:700;
+
+  color:#000;
+
+  margin-bottom:90px;
+}
+
+.footer-left small{
+  font-family:'Outfit', sans-serif;
+
+  font-size:1rem;
+  font-weight:800;
+
+  color:#000;
+}
+
+/* =========================
+   RIGHT
+========================= */
+
+.footer-right{
+  position:relative;
+
+  width:420px;
+  height:320px;
+}
+
+/* =========================
+   SOCIALS
+========================= */
+
+.footer-socials{
+  display:flex;
+
+  gap:18px;
+
+  justify-content:flex-end;
+
+  margin-bottom:20px;
+}
+
+.footer-socials a{
+  width:70px;
+  height:70px;
+
+  border-radius:50%;
+
+  background:#000;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-decoration:none;
+
+  transition:.3s ease;
+}
+
+.footer-socials a:hover{
+  transform:translateY(-6px);
+}
+
+.footer-socials i{
+  color:#fff;
+
+  font-size:2rem;
+}
+
+/* =========================
+   CHARACTER
+========================= */
+
+.footer-character{
+  position:absolute;
+
+  width:230px;
+
+  right:40px;
+  bottom:0;
+
+  z-index:5;
+
+  animation:floatCharacter 4s ease-in-out infinite;
+}
+
+/* =========================
+   CAT
+========================= */
+
+.footer-cat{
+  position:absolute;
+
+  width:120px;
+
+  left:20px;
+  bottom:10px;
+
+  z-index:3;
+
+  animation:floatCat 3.5s ease-in-out infinite;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes floatCharacter{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-12px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+@keyframes floatCat{
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-8px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+
+  .footer{
+    padding:0px 30px 0px;
+  }
+
+  .footer-container{
+    flex-direction:column;
+
+    align-items:center;
+    text-align:center;
+
+    gap:60px;
+  }
+
+  .footer-left{
+    align-items:center;
+  }
+
+  .footer-left span{
+    margin-bottom:40px;
+  }
+
+  .footer-left h3{
+    margin-bottom:50px;
+  }
+
+  .footer-right{
+    width:100%;
+    max-width:350px;
+  }
+
+  .footer-socials{
+    justify-content:center;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .footer{
+    padding:0px 20px 0px;
+  }
+
+  .footer-left h2{
+    font-size:2.2rem;
+  }
+
+  .footer-left p,
+  .footer-left span{
+    font-size:1rem;
+  }
+
+  .footer-left h3{
+    font-size:1.5rem;
+  }
+
+  .footer-left small{
+    font-size:1rem;
+  }
+
+  .footer-socials a{
+    width:58px;
+    height:58px;
+  }
+
+  .footer-socials i{
+    font-size:1.5rem;
+  }
+
+  .footer-character{
+    width:180px;
+  }
+
+  .footer-cat{
+    width:90px;
+  }
+
+}

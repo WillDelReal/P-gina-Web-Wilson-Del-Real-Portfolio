@@ -1,0 +1,345 @@
+/* =========================
+   HEADER
+========================= */
+
+.glass-header{
+  position:fixed;
+
+  top:30px;
+  left:50%;
+
+  transform:translateX(-50%);
+
+  width:82%;
+  max-width:1150px;
+
+  height:72px;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 24px;
+
+  border-radius:60px;
+
+  background:rgba(255,255,255,0.28);
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border:2px solid rgba(255,255,255,0.4);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.15);
+
+  z-index:999;
+}
+
+.logo img{
+  width:55px;
+  height:55px;
+
+  object-fit:contain;
+}
+
+/* =========================
+   NAV
+========================= */
+
+nav{
+  position:absolute;
+
+  left:50%;
+  transform:translateX(-50%);
+
+  display:flex;
+  align-items:center;
+
+  gap:32px;
+}
+
+nav a{
+  text-decoration:none;
+
+  font-family:'Pixelify Sans', sans-serif;
+  font-size:1.2rem;
+  font-weight:500;
+
+  color:#ffffff;
+
+  letter-spacing:1px;
+
+  transition:0.3s ease;
+}
+
+nav a:hover{
+  opacity:0.7;
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-icon{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  cursor:pointer;
+}
+
+/* =========================
+   TICKER
+========================= */
+
+.ticker{
+  position:relative;
+
+  width:calc(100vw + 80px);
+
+  margin-left:-40px;
+
+  height:70px;
+
+  background:#F2D04B;
+
+  overflow:hidden;
+
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+
+  z-index:10;
+
+  margin-top:120px;
+}
+
+.ticker-track{
+  display:flex;
+
+  width:max-content;
+
+  animation:scrollTicker 5s linear infinite;
+}
+
+.ticker-track span{
+  font-family:'Pixelify Sans', sans-serif;
+
+  font-size:2.5rem;
+  font-weight:500;
+
+  color:#000;
+
+  white-space:nowrap;
+
+  padding-right:120px;
+}
+
+@keyframes scrollTicker{
+
+  from{
+    transform:translateX(0);
+  }
+
+  to{
+    transform:translateX(-50%);
+  }
+
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contactsection{
+  position:relative;
+
+  width:calc(100vw + 80px);
+
+  margin-left:-40px;
+}
+
+/* =========================
+   BANNER
+========================= */
+
+.contact-banner{
+    position:relative;
+
+  width:calc(100vw + 80px);
+  margin-left:-40px;
+
+  min-height:750px;
+
+  background-image:url("../img/contact-bg.png");
+
+  background-size:100% 100%;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  padding:120px 20px 80px;
+   overflow:hidden;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.contact-content{
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+
+  align-items:center;
+  justify-content:center;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.contact-title{
+  font-family:'Outfit', sans-serif;
+
+  font-size:5rem;
+  font-weight:800;
+
+  color:#D50000;
+
+  text-shadow:
+    0px 5px 12px rgba(0,0,0,0.25);
+
+  margin-bottom:25px;
+  transform:translateY(-100px);
+}
+
+/* =========================
+   FORM
+========================= */
+
+.console-form{
+  width:300px;
+
+  display:flex;
+  flex-direction:column;
+
+  gap:12px;
+  transform:translateY(-38px);
+}
+
+.console-form input,
+.console-form textarea{
+
+  width:100%;
+
+  border:none;
+  outline:none;
+
+  background:#E9E9E9;
+
+  font-family:'Pixelify Sans', sans-serif;
+
+  font-size:1.3rem;
+
+  color:#000;
+
+  padding:14px 24px;
+
+  box-shadow:
+    0 10px 20px rgba(0,0,0,0.25);
+
+  resize:none;
+}
+
+.console-form input{
+  height:52px;
+
+  border-radius:50px;
+}
+
+.console-form textarea{
+  height:85px;
+
+  border-radius:40px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.contact-description{
+  margin-top:40px;
+
+  text-align:center;
+
+  color:#fff;
+
+  font-family:'Outfit', sans-serif;
+  transform:translateY(40px);
+}
+
+.contact-description p{
+  font-size:1.1rem;
+  font-weight:600;
+
+  line-height:1.1;
+}
+
+.contact-description h3{
+  margin-top:8px;
+
+  font-size:2rem;
+  font-weight:300;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .glass-header{
+    width:92%;
+
+    padding:0 18px;
+  }
+
+  nav{
+    gap:18px;
+  }
+
+  nav a{
+    font-size:0.9rem;
+  }
+
+  .contact-title{
+    font-size:3rem;
+
+    text-align:center;
+  }
+
+  .console-form{
+    width:90%;
+    max-width:320px;
+  }
+
+  .ticker{
+    height:60px;
+  }
+
+  .ticker-track span{
+    font-size:1.8rem;
+  }
+
+  .console-form input,
+  .console-form textarea{
+    font-size:1.1rem;
+  }
+
+}

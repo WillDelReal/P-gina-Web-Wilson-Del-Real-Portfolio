@@ -1,0 +1,470 @@
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section{
+  width:100%;
+
+  min-height:1400px;
+
+  padding:20px 0 0px;
+
+  position:relative;
+
+  background-image:url("../img/patron-1.png");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.about-hero{
+  position:relative;
+
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.about-title{
+  position:relative;
+
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  z-index:5;
+}
+
+.title-top{
+  position:relative;
+
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+}
+
+.title-bottom{
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+
+  gap:35px;
+
+  margin-top:-30px;
+}
+
+.hello-box{
+  background:#fff;
+
+  padding:10px 38px;
+}
+
+.hello-box h1{
+  font-size:9rem;
+  line-height:0.9;
+
+  font-weight:900;
+
+  color:#000;
+}
+
+.im-box{
+  background:#000;
+
+  padding:0 22px;
+}
+
+.im-box h1{
+  font-size:8rem;
+  line-height:1;
+
+  font-weight:900;
+
+  color:var(--yellow);
+}
+
+.will-text{
+  font-size:10rem;
+  line-height:0.9;
+
+  font-weight:900;
+
+  color:#000;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.about-content{
+  position:relative;
+
+  width:100%;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  margin-top:-20px;
+}
+
+/* =========================
+   CENTER
+========================= */
+
+.about-center{
+  position:relative;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  z-index:3;
+}
+
+.main-photo-wrapper{
+  width:420px;
+  height:520px;
+
+  border-radius:40px;
+
+  overflow:hidden;
+
+  background:#fff;
+}
+
+.main-photo{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.portfolio-btn{
+  position:relative;
+  top:100px;
+
+
+  background:#EF3732;
+
+  color:#fff;
+
+  font-family:'Pixelify Sans', sans-serif;
+
+  font-size:2rem;
+
+  padding:20px 42px;
+
+  border-radius:999px;
+
+  box-shadow:
+    inset 0 -6px 0 rgba(0,0,0,0.15),
+    0 10px 25px rgba(0,0,0,0.15);
+
+  transition:.3s ease;
+transform:translateY(100px);
+}
+
+.portfolio-btn:hover{
+  transform:translateY(200px);
+}
+
+/* =========================
+   PIXEL TAG
+========================= */
+
+.pixel-tag{
+  position:absolute;
+
+  left:140px;
+  top:420px;
+
+  background:#000;
+
+  padding:14px 20px;
+
+  font-family:'Pixelify Sans', sans-serif;
+
+  font-size:2rem;
+  line-height:1.1;
+
+  color:#fff;
+
+  z-index:6;
+}
+
+/* =========================
+   STICKERS
+========================= */
+
+.sticker{
+  position:absolute;
+
+  object-fit:contain;
+
+  z-index:4;
+
+  filter:
+    drop-shadow(0 5px 10px rgba(0,0,0,0.15));
+}
+
+/* TOP FACE */
+.sticker-face{
+  width:120px;
+
+  right:260px;
+  top:-20px;
+}
+
+/* LEFT ASTRO */
+.sticker-astro{
+  width:140px;
+
+  left:70px;
+  top:260px;
+}
+
+/* LEFT BOTTOM */
+.sticker-snorlax{
+  width:160px;
+
+  left:170px;
+  bottom:180px;
+}
+
+/* CHARACTER */
+.sticker-character{
+  width:180px;
+
+  right:310px;
+  bottom:130px;
+}
+
+/* JAPAN */
+.sticker-japan{
+  width:140px;
+
+  right:120px;
+  top:340px;
+}
+
+/* ELEPHANTS */
+.sticker-elephants{
+  width:250px;
+
+  right:180px;
+  bottom:160px;
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.about-description{
+  width:100%;
+  max-width:900px;
+
+margin-top:220px;
+
+  text-align:center;
+}
+
+.about-description p{
+  font-size:1.5rem;
+  font-weight:600;
+
+  line-height:1.2;
+
+  color:#fff;
+
+transform:translateY(-80px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+  .hello-box h1{
+    font-size:7rem;
+  }
+
+  .im-box h1{
+    font-size:6rem;
+  }
+
+  .will-text{
+    font-size:7.5rem;
+  }
+
+  .sticker-face{
+    right:130px;
+  }
+
+  .pixel-tag{
+    left:40px;
+  }
+
+  .sticker-astro{
+    left:0;
+  }
+
+  .sticker-snorlax{
+    left:30px;
+  }
+
+  .sticker-japan{
+    right:20px;
+  }
+
+  .sticker-character{
+    right:170px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .about-section{
+    padding:20px 0 100px;
+  }
+
+  .hello-box h1{
+    font-size:4.5rem;
+  }
+
+  .im-box h1{
+    font-size:4rem;
+  }
+
+  .will-text{
+    font-size:5rem;
+  }
+
+  .title-bottom{
+    gap:18px;
+
+    margin-top:-10px;
+  }
+
+  .main-photo-wrapper{
+    width:320px;
+    height:420px;
+  }
+
+  .portfolio-btn{
+    font-size:1.3rem;
+
+    padding:16px 28px;
+  }
+
+  .pixel-tag{
+    position:relative;
+
+    left:auto;
+    top:auto;
+
+    margin-top:25px;
+
+    font-size:1.3rem;
+  }
+
+  .sticker{
+    position:relative !important;
+
+    inset:auto !important;
+  }
+
+  .about-hero{
+    gap:25px;
+  }
+
+  .about-content{
+    gap:25px;
+  }
+
+  .sticker-face{
+    width:90px;
+  }
+
+  .sticker-astro,
+  .sticker-snorlax,
+  .sticker-japan{
+    width:100px;
+  }
+
+  .sticker-character{
+    width:120px;
+  }
+
+  .sticker-elephants{
+    width:170px;
+  }
+
+  .about-description{
+    margin-top:40px;
+  }
+
+  .about-description p{
+    font-size:1rem;
+  }
+
+}
+
+@media(max-width:540px){
+
+  .hello-box{
+    padding:8px 18px;
+  }
+
+  .hello-box h1{
+    font-size:3rem;
+  }
+
+  .im-box{
+    padding:0 14px;
+  }
+
+  .im-box h1{
+    font-size:2.6rem;
+  }
+
+  .will-text{
+    font-size:3.5rem;
+  }
+
+  .main-photo-wrapper{
+    width:100%;
+    max-width:290px;
+
+    height:360px;
+
+    border-radius:28px;
+  }
+
+  .portfolio-btn{
+    width:100%;
+
+    text-align:center;
+  }
+
+}
